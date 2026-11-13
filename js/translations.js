@@ -9,7 +9,7 @@ const translations = {
         credits: "Credits",
         emailUs: "Email Us",
         seagullTown: "Seagull Town",
-        copyright: "© 2025",
+        copyright: "© 2025-2026",
         logoImage: "images/seagull/TitleLogo.webp",
         font: "'Outfit', sans-serif"
     },
@@ -23,7 +23,7 @@ const translations = {
         credits: "制作人员",
         emailUs: "联系我们",
         seagullTown: "海鸥镇",
-        copyright: "© 2025",
+        copyright: "© 2025-2026",
         logoImage: "images/seagull/TitleLogoChinese.png", // You can change this to TitleLogo_CN.png if you have a Chinese version
         font: "'Noto Sans SC', sans-serif"
     },
@@ -37,7 +37,7 @@ const translations = {
         credits: "クレジット",
         emailUs: "お問い合わせ",
         seagullTown: "カモメタウン",
-        copyright: "© 2025",
+        copyright: "© 2025-2026",
         logoImage: "images/seagull/TitleLogo.webp", // You can change this to TitleLogo_JP.png if you have a Japanese version
         font: "'Noto Sans JP', sans-serif"
     },
@@ -51,7 +51,7 @@ const translations = {
         credits: "製作人員",
         emailUs: "聯絡我哋",
         seagullTown: "海鷗鎮",
-        copyright: "© 2025",
+        copyright: "© 2025-2026",
         logoImage: "images/seagull/TitleLogoChinese.png",
         font: "'Noto Sans HK', sans-serif"
     }

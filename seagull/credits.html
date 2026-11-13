@@ -122,19 +122,23 @@
             border-radius: 10px;
             padding: 20px;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
-            cursor: pointer;
             text-align: left;
             border: none;
             color: white;
         }
 
-        .team-member:hover {
+        /* Only cards that link somewhere look clickable */
+        a.member-link .team-member {
+            cursor: pointer;
+        }
+
+        a.member-link .team-member:hover {
             transform: translateY(-5px);
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
             background: rgba(255, 255, 255, 0.1);
         }
 
-        .team-member:active {
+        a.member-link .team-member:active {
             transform: translateY(0px);
             box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
         }
@@ -254,7 +258,7 @@
             </a>
             
             <!-- Davide Zhu -->
-            <a href="https://unsame.fun/team/davide" class="member-link">
+            <div class="member-link">
                 <div class="team-member">
                     <div class="icon-container">
                         <img src="../images/seagull/credits/Davide Zhu.png" alt="Davide Zhu" class="masked-icon mask-circle">
@@ -264,10 +268,10 @@
                         <div class="member-role">Sound Designer</div>
                     </div>
                 </div>
-            </a>
+            </div>
             
             <!-- Manas Sara -->
-            <a href="https://unsame.fun/team/manas" class="member-link">
+            <div class="member-link">
                 <div class="team-member">
                     <div class="icon-container">
                         <img src="../images/seagull/credits/Manas Sara.png" alt="Manas Sara" class="masked-icon mask-circle">
@@ -277,7 +281,7 @@
                         <div class="member-role">Programmer, Designer</div>
                     </div>
                 </div>
-            </a>
+            </div>
             
             <!-- Mohesha Bajpai -->
             <a href="https://www.moheshaa.com" class="member-link">
@@ -293,7 +297,7 @@
             </a>
             
             <!-- Manoj Sara -->
-            <a href="https://unsame.fun/team/manoj" class="member-link">
+            <div class="member-link">
                 <div class="team-member">
                     <div class="icon-container">
                         <img src="../images/seagull/credits/Manoj Sara.png" alt="Manoj Sara" class="masked-icon mask-circle">
@@ -303,36 +307,62 @@
                         <div class="member-role">Programmer</div>
                     </div>
                 </div>
-            </a>
+            </div>
             
             <!-- Eizi Yu -->
-            <a href="https://unsame.fun/team/eizi" class="member-link">
+            <div class="member-link">
                 <div class="team-member">
                     <div class="icon-container">
-                        <img src="images/headshots/Eizi.jpg" alt="Eizi Yu" class="masked-icon mask-circle">
+                        <img src="../images/team/eizi.jpg" alt="Eizi Yu" class="masked-icon mask-circle">
                     </div>
                     <div class="member-info">
                         <div class="member-name">Eizi Yu</div>
                         <div class="member-role">Marketing, Designer</div>
                     </div>
                 </div>
-            </a>
-            
-            <!-- Franco Toledo -->
-            <a href="https://unsame.fun/team/franco" class="member-link">
+            </div>
+
+            <!-- Yukiqioqio -->
+            <div class="member-link">
                 <div class="team-member">
                     <div class="icon-container">
-                        <img src="images/headshots/Franco.jpg" alt="Franco Toledo" class="masked-icon mask-circle">
+                        <img src="../images/team/yukiqioqio.jpg" alt="Yukiqioqio" class="masked-icon mask-circle">
+                    </div>
+                    <div class="member-info">
+                        <div class="member-name">Yukiqioqio</div>
+                        <div class="member-role">3D Artist</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 四蛋 -->
+            <div class="member-link">
+                <div class="team-member">
+                    <div class="icon-container">
+                        <img src="../images/team/sidan.webp" alt="四蛋" class="masked-icon mask-circle">
+                    </div>
+                    <div class="member-info">
+                        <div class="member-name" lang="zh-CN">四蛋</div>
+                        <div class="member-role">Marketing</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Franco Toledo -->
+            <div class="member-link">
+                <div class="team-member">
+                    <div class="icon-container">
+                        <img src="../images/team/franco.jpg" alt="Franco Toledo" class="masked-icon mask-circle">
                     </div>
                     <div class="member-info">
                         <div class="member-name">Franco Toledo</div>
                         <div class="member-role">Music Composer <span class="external-tag">EXTERNAL</span></div>
                     </div>
                 </div>
-            </a>
+            </div>
 
             <!-- Gabriel Gallegos -->
-            <a href="https://unsame.fun/team/gabriel" class="member-link">
+            <div class="member-link">
                 <div class="team-member">
                     <div class="icon-container">
                         <img src="../images/seagull/credits/Gabriel Gallegos.jpg" alt="Gabriel Gallegos" class="masked-icon mask-circle">
@@ -342,10 +372,10 @@
                         <div class="member-role">Music Composer <span class="external-tag">EXTERNAL</span></div>
                     </div>
                 </div>
-            </a>
+            </div>
             
             <!-- Sammie Chen -->
-            <a href="https://unsame.fun/team/sammie" class="member-link">
+            <div class="member-link">
                 <div class="team-member">
                     <div class="icon-container">
                         <img src="../images/seagull/credits/Sammie Chen.jpg" alt="Sammie Chen" class="masked-icon mask-circle">
@@ -355,7 +385,7 @@
                         <div class="member-role">UX Designer <span class="external-tag">EXTERNAL</span></div>
                     </div>
                 </div>
-            </a>
+            </div>
         </div>
 
         <div class="description">
@@ -365,7 +395,7 @@
         </div>
 
         <div class="description">
-            <p>© 2026 <a href="https://unsame.fun">unSAME Studio LLC</a></p>
+            <p>© 2025-2026 <a href="https://unsame.fun">unSAME Studio LLC</a></p>
         </div>
     </div>
 
