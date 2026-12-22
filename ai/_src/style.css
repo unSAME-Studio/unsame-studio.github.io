@@ -535,3 +535,14 @@ html[lang=en] #hi h2{font-size:min(6.6vw,102px);letter-spacing:-.018em;line-heig
   .stats span{font-size:12px}
   .overnight time{font-size:12px}
 }
+
+/* awards: no numbers above, and a tighter, smaller wall of laurels */
+.laurels{margin-top:56px;gap:9px 15px;max-width:900px}
+.laurels li{gap:3px}
+.laurels svg{width:10px;height:20px}
+.laurels span{font-size:.72rem;letter-spacing:.1px;white-space:nowrap}
+@media(max-width:780px){
+  .laurels{margin-top:36px;gap:7px 10px}
+  .laurels svg{width:8px;height:16px}
+  .laurels span{font-size:10.5px}
+}

@@ -143,10 +143,6 @@
     "en": "games & demos",
     "zh": "款游戏与 Demo"
   },
-  "f2": {
-    "en": "awards",
-    "zh": "个奖项"
-  },
   "a1": {
     "en": "MAGFest MIVS",
     "zh": "MAGFest MIVS"
@@ -402,14 +398,6 @@
   "tasteB": {
     "en": "with taste.",
     "zh": "还是你说了算。"
-  },
-  "f3": {
-    "en": "exhibitions",
-    "zh": "场展会"
-  },
-  "f4": {
-    "en": "countries on 3 continents",
-    "zh": "个国家，横跨三大洲"
   },
   "weird": {
     "en": "weird",
